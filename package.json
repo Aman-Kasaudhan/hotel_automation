@@ -1,0 +1,15 @@
+{
+  "name": "hotel-automation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Rule-based hotel operations agent for the Azzurro Hotels assessment",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node --check src/index.js && node --check src/agent.js && node --check src/api.js && node --check src/rules.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7"
+  }
+}
